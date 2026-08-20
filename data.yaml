@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['hair_net']
+
+roboflow:
+  workspace: nn-a7dwg
+  project: hairnet-detection-65sxz
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/nn-a7dwg/hairnet-detection-65sxz/dataset/1
